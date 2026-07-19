@@ -1,0 +1,2 @@
+# Ajak-
+Sayang sekali sayang 
